@@ -1,0 +1,7 @@
+pandas==3.0.3
+XlsxWriter==3.2.9
+matplotlib==3.10.9
+# Matplotlib uses Pillow to render PNGs. Keep the patched release explicit.
+Pillow==13.0.0
+psycopg[binary]==3.3.6
+python-dotenv==1.2.2
